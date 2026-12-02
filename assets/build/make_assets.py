@@ -74,7 +74,6 @@ AWARDS = [
     ("1st Runner-Up", "GCash ImaGnation 2026"),
     ("2nd Runner-Up", "ACM TechSprint 2026"),
     ("Dean's Lister", "FEU Tech, 2025 - 2026"),
-    ("6th Runner-Up", "ARTwakening 2024"),
     ("PMI Project Management Ready", "Project Management Institute, 2026"),
     ("IT Specialist: Python", "Certiport, 2025"),
     ("Presented the ODIN paper", "FEU Tech Research Colloquium 2026"),
@@ -289,7 +288,7 @@ def header(t):
     )
     label = f"{NAME} ({HANDLE}): a pixel-art street in a made-up Manila at night, with six neon shop signs " \
             f"(Home, About me, Tools, Projects, Awards, Contact) and pixel-me standing by a jeepney. " + " ".join(DIALOGUE)
-    write("assets/header.svg", svg(W, H, label, "".join(body), css, t.glyph_defs()))
+    write("assets/street.svg", svg(W, H, label, "".join(body), css, t.glyph_defs()))
 
 
 # ---- Shop-sign headings -----------------------------------------------------------------------
@@ -322,7 +321,7 @@ def button(t, filename, label, icon, primary=False):
         f'<g transform="translate({pad} {(h - 20) / 2})" fill="{ink}" color="{ink}" shape-rendering="auto">{ICONS[icon]}</g>',
         t.text(label, pad + 30, h / 2 + t.cap(size) / 2, size, ink),
     ]
-    write(f"assets/{filename}", svg(w, h + lip, label, "".join(body), defs=t.glyph_defs()))
+    write(f"assets/key-{filename}.svg", svg(w, h + lip, label, "".join(body), defs=t.glyph_defs()))
 
 
 # ---- A project's stack on a steel plate -------------------------------------------------------
@@ -454,6 +453,8 @@ def display_case(t):
     pw = (w - 2 * border - 2 * inner_pad - (cols - 1) * gap) / cols
     for i, (title, detail) in enumerate(AWARDS):
         x = border + inner_pad + (i % cols) * (pw + gap)
+        if i == len(AWARDS) - 1 and i % cols == 0:  # a lone plaque on the last row sits centred
+            x = (w - pw) / 2
         y = border + inner_pad + (i // cols) * (plaque_h + gap)
         body += [
             f'<rect x="{x}" y="{y}" width="{pw}" height="{plaque_h}" fill="#b29460"/>',
@@ -469,20 +470,6 @@ def display_case(t):
     write("assets/awards.svg", svg(w, h, label, "".join(body), defs=t.glyph_defs()))
 
 
-# ---- The postmark at the foot -----------------------------------------------------------------
-def postmark(t):
-    colour = SIGNS["home"][0]
-    text = "Sent from a made-up Manila"
-    size, h, pad = 20, 34, 10
-    w = round(pad + t.width(text, size) + pad)
-    body = [
-        f'<rect width="{w}" height="{h}" fill="{INK}"/>',
-        f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="none" stroke="{colour}" stroke-width="2"/>',
-        t.text(text, pad, h / 2 + t.cap(size) / 2, size, colour),
-    ]
-    write("assets/postmark.svg", svg(w, h, text, "".join(body), defs=t.glyph_defs()))
-
-
 if __name__ == "__main__":
     if not FONT.exists():
         sys.exit(f"Can't find the portfolio at {SRC} (looked for {FONT}). Pass its path, and run npm install there.")
@@ -490,15 +477,14 @@ if __name__ == "__main__":
     for place, word in [("school", "ABOUT ME"), ("arcade", "PROJECTS"), ("store", "TOOLS"),
                         ("trophy-shop", "AWARDS"), ("post-office", "CONTACT")]:
         sign(Type(), place, word)
-    button(Type(), "btn-portfolio.svg", "Walk the street", "go", primary=True)
-    button(Type(), "btn-email.svg", "Email", "email")
-    button(Type(), "btn-linkedin.svg", "LinkedIn", "linkedin")
-    button(Type(), "btn-facebook.svg", "Facebook", "facebook")
-    button(Type(), "btn-play.svg", "Play it", "play", primary=True)
-    button(Type(), "btn-source.svg", "Source", "source")
+    button(Type(), "portfolio", "Walk the street", "go", primary=True)
+    button(Type(), "email", "Email", "email")
+    button(Type(), "linkedin", "LinkedIn", "linkedin")
+    button(Type(), "facebook", "Facebook", "facebook")
+    button(Type(), "play", "Play it", "play", primary=True)
+    button(Type(), "source", "Source", "source")
     for name, (shot, stack) in PROJECTS.items():
         stack_plate(Type(), name, stack)
         cabinet_shot(name, shot)
     pegboard(Type())
     display_case(Type())
-    postmark(Type())

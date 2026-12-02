@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://russm.vercel.app"><img src="assets/header.svg" width="100%" alt="Russell Magdaong (RUSSM): a pixel-art street in a made-up Manila at night, with six neon shop signs and pixel-me standing by a jeepney. I build games that teach things." /></a>
+  <a href="https://russm.vercel.app"><img src="assets/street.svg" width="100%" alt="Russell Magdaong (RUSSM): a pixel-art street in a made-up Manila at night, with six neon shop signs and pixel-me standing by a jeepney. I build games that teach things." /></a>
   <br /><br />
-  <a href="https://russm.vercel.app"><img src="assets/btn-portfolio.svg" height="48" alt="Walk the street: my portfolio" /></a>&nbsp;
-  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://www.facebook.com/russssm"><img src="assets/btn-facebook.svg" height="48" alt="Facebook" /></a>
+  <a href="https://russm.vercel.app"><img src="assets/key-portfolio.svg" height="48" alt="Walk the street: my portfolio" /></a>&nbsp;
+  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/key-email.svg" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/key-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.facebook.com/russssm"><img src="assets/key-facebook.svg" height="48" alt="Facebook" /></a>
 </div>
 
 <br />
@@ -41,7 +41,7 @@ What happens after you hit submit is the interesting part. The game records how 
 
 <img src="assets/stack-odin.svg" height="36" alt="Built with Godot 4, GDScript, ASP.NET Core 8, PostgreSQL, React" />
 
-<a href="https://insomnicode-odin.vercel.app"><img src="assets/btn-play.svg" height="40" alt="Play ODIN" /></a>&nbsp; <a href="https://github.com/russellmagdaong/odin-game"><img src="assets/btn-source.svg" height="40" alt="ODIN game client source" /></a>
+<a href="https://insomnicode-odin.vercel.app"><img src="assets/key-play.svg" height="40" alt="Play ODIN" /></a>&nbsp; <a href="https://github.com/russellmagdaong/odin-game"><img src="assets/key-source.svg" height="40" alt="ODIN game client source" /></a>
 
 <br clear="both" />
 
@@ -58,7 +58,7 @@ Gemini writes the questions and the feedback, but it never grades anything. Ordi
 
 <img src="assets/stack-tako.svg" height="36" alt="Built with Godot 4, GDScript, SQLite, Supabase, Gemini 2.5 Flash" />
 
-<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/btn-source.svg" height="40" alt="TAKO source" /></a>
+<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/key-source.svg" height="40" alt="TAKO source" /></a>
 
 <br clear="both" />
 
@@ -75,7 +75,7 @@ It started as a Java Swing project for a college class. I later ported it to the
 
 <img src="assets/stack-algebrawl.svg" height="36" alt="Built with React 19, TypeScript, Vite, Tailwind CSS, KaTeX" />
 
-<a href="https://algebrawl.vercel.app"><img src="assets/btn-play.svg" height="40" alt="Play Algebrawl" /></a>&nbsp; <a href="https://github.com/russellmagdaong/algebrawl"><img src="assets/btn-source.svg" height="40" alt="Algebrawl source" /></a>
+<a href="https://algebrawl.vercel.app"><img src="assets/key-play.svg" height="40" alt="Play Algebrawl" /></a>&nbsp; <a href="https://github.com/russellmagdaong/algebrawl"><img src="assets/key-source.svg" height="40" alt="Algebrawl source" /></a>
 
 <br clear="both" />
 
@@ -92,7 +92,7 @@ The part I spent the most time on is what it can't do. Claude gets a short list 
 
 <img src="assets/stack-nova.svg" height="36" alt="Built with Python, PySide6, Claude Code CLI, faster-whisper, Vosk, Kokoro TTS" />
 
-<a href="https://github.com/russellmagdaong/nova-voice-assistant"><img src="assets/btn-source.svg" height="40" alt="NOVA source" /></a>
+<a href="https://github.com/russellmagdaong/nova-voice-assistant"><img src="assets/key-source.svg" height="40" alt="NOVA source" /></a>
 
 <br clear="both" />
 
@@ -102,7 +102,7 @@ The part I spent the most time on is what it can't do. Claude gets a short list 
 
 <h2><img src="assets/sign-trophy-shop.svg" height="56" alt="Awards" /></h2>
 
-<img src="assets/awards.svg" width="100%" alt="1st Runner-Up, GCash ImaGnation 2026. 2nd Runner-Up, ACM TechSprint 2026. Dean's Lister, FEU Tech, 2025 to 2026. 6th Runner-Up, ARTwakening 2024. PMI Project Management Ready, Project Management Institute, 2026. IT Specialist: Python, Certiport, 2025. Presented the ODIN paper, FEU Tech Research Colloquium 2026. DOST-SEI Scholar." />
+<img src="assets/awards.svg" width="100%" alt="1st Runner-Up, GCash ImaGnation 2026. 2nd Runner-Up, ACM TechSprint 2026. Dean's Lister, FEU Tech, 2025 to 2026. PMI Project Management Ready, Project Management Institute, 2026. IT Specialist: Python, Certiport, 2025. Presented the ODIN paper, FEU Tech Research Colloquium 2026. DOST-SEI Scholar." />
 
 <details>
 <summary><b>CTFs, certificates and organizations</b></summary>
@@ -132,15 +132,13 @@ The part I spent the most time on is what it can't do. Claude gets a short list 
 Want to talk games, code, or a project? Say hi.
 
 <p>
-  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://www.facebook.com/russssm"><img src="assets/btn-facebook.svg" height="48" alt="Facebook" /></a>
+  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/key-email.svg" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/key-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.facebook.com/russssm"><img src="assets/key-facebook.svg" height="48" alt="Facebook" /></a>
 </p>
 
 <br />
 
 <div align="center">
-  <img src="assets/postmark.svg" height="34" alt="Sent from a made-up Manila" />
-  <br />
   <sub>The street, shops and pixel-me are from <a href="https://russm.vercel.app">my portfolio</a>, drawn in Aseprite. Pixel font: Jersey 10 (SIL Open Font License).</sub>
 </div>
