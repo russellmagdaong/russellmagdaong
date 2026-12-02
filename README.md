@@ -1,96 +1,146 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Russell Magdaong. I build games that teach things." />
+  <a href="https://russm.vercel.app"><img src="assets/header.svg" width="100%" alt="Russell Magdaong (RUSSM): a pixel-art street in a made-up Manila at night, with six neon shop signs and pixel-me standing by a jeepney. I build games that teach things." /></a>
   <br /><br />
-  <a href="https://www.facebook.com/russssm"><img src="assets/btn-facebook.svg" height="40" alt="Facebook" /></a>
-  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email" /></a>
-  <a href="https://russm.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
+  <a href="https://russm.vercel.app"><img src="assets/btn-portfolio.svg" height="48" alt="Walk the street: my portfolio" /></a>&nbsp;
+  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.facebook.com/russssm"><img src="assets/btn-facebook.svg" height="48" alt="Facebook" /></a>
 </div>
 
 <br />
 
-I'm a student developer from the Philippines and a DOST-SEI scholar. Most of what I build ends up being a game that teaches something: math, programming, or whatever I was struggling to learn at the time.
+<h2><img src="assets/sign-school.svg" height="56" alt="About me" /></h2>
+
+I'm a 4th-year BS Computer Science student at FEU Tech, specializing in Software Engineering, and a DOST-SEI scholar from the Philippines. Most of what I build ends up being a game that teaches something: math, programming, or whatever I was struggling to learn at the time.
 
 I like the part of a project where the "fun" layer and the "is this actually correct" layer have to meet. In practice that means a lot of Godot on the front and a lot of plain, deterministic code behind it.
 
-I'm currently looking for a software engineering internship.
+Away from that, I edit videos, play games and make music, and I take part in CTFs and hackathons.
 
-## What I've been building
+| | |
+| --- | --- |
+| **School** | FEU Tech, 4th year, BS Computer Science (Software Engineering) |
+| **Thesis** | ODIN, defended |
+| **Now building** | NOVA, a voice assistant |
+| **Open to** | Software engineering and game dev internships |
+
+<h2><img src="assets/sign-arcade.svg" height="56" alt="Projects" /></h2>
+
+My portfolio is itself a game: a pixel street you can walk, with these four in its arcade. If you'd rather skim, it has a text version too.
 
 ### ODIN
 
-<a href="https://insomnicode-odin.vercel.app"><img src="assets/odin.png" align="right" width="46%" alt="ODIN's battle screen, with a code editor next to the player character" /></a>
+<a href="https://insomnicode-odin.vercel.app"><img src="assets/screen-odin.png" align="right" width="46%" alt="ODIN's battle screen, with a code editor next to the player character" /></a>
 
-**A tutoring system disguised as a dungeon crawler.** ODIN is my undergraduate thesis, built with three teammates as InsomniCode. It teaches C# arrays through a pixel-art RPG: you walk a dungeon, run into an enemy, and win the fight by writing real code in an in-game editor.
+**A tutoring system disguised as a dungeon crawler.**<br />
+<sub>Undergraduate thesis · defended 2026 · team of four</sub>
 
-The interesting part is what happens after you hit submit. The game records how you typed (pauses, bursts, how much you changed between attempts) and sends it with your code to an ASP.NET Core backend. Roslyn parses the code to find the specific misconception, such as an off-by-one loop bound, and Bayesian Knowledge Tracing estimates how well you know the skill. The typing data tells a student who is thinking apart from one who is guessing or stuck, and the hint you get depends on which one you are.
+ODIN is my undergraduate thesis, built with three teammates as InsomniCode. It teaches C# arrays through a pixel-art RPG: you walk a dungeon, run into an enemy, and win the fight by writing real code in an in-game editor.
 
-`Godot 4` `GDScript` `ASP.NET Core 8` `PostgreSQL` `React`
+What happens after you hit submit is the interesting part. The game records how you typed (pauses, bursts, how much you changed between attempts) and sends it with your code to an ASP.NET Core backend. Roslyn reads the code to find the exact misconception, such as an off-by-one loop bound, and Bayesian Knowledge Tracing estimates how well you know each skill. The typing data tells a student who is thinking apart from one who is guessing or stuck, and the hint you get depends on which one you are. I presented the paper at the FEU Tech Research Colloquium 2026.
 
-<a href="https://insomnicode-odin.vercel.app"><img src="assets/btn-play.svg" height="30" alt="Play ODIN" /></a> <a href="https://github.com/russellmagdaong/odin-game"><img src="assets/btn-source.svg" height="30" alt="ODIN game client source" /></a>
+<img src="assets/stack-odin.svg" height="36" alt="Built with Godot 4, GDScript, ASP.NET Core 8, PostgreSQL, React" />
+
+<a href="https://insomnicode-odin.vercel.app"><img src="assets/btn-play.svg" height="40" alt="Play ODIN" /></a>&nbsp; <a href="https://github.com/russellmagdaong/odin-game"><img src="assets/btn-source.svg" height="40" alt="ODIN game client source" /></a>
 
 <br clear="both" />
 
 ### TAKO
 
-<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/tako.png" align="right" width="46%" alt="TAKO's opening area, a pixel-art billiard hall" /></a>
+<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/screen-tako.png" align="right" width="46%" alt="TAKO's opening area, a pixel-art billiard hall" /></a>
 
-**A math RPG that works without internet.** TAKO is an Android game for Grades 7 to 10, aligned with the DepEd curriculum and playable in English or Filipino. It was built for students who don't have reliable internet, so everything runs from a local SQLite database and syncs to Supabase only when a connection exists.
+**A math RPG for students without reliable internet.**<br />
+<sub>Android game · Grades 7 to 10 · English or Filipino</sub>
 
-Gemini writes the questions and the feedback, but it never grades anything. Answers are checked by ordinary code that knows `1/2`, `0.5` and `2/4` are the same number, and wrong answers are matched to known mistakes before the AI is asked to explain them. If the AI is unreachable, the game falls back to templates and keeps going.
+TAKO is built around the DepEd curriculum. It is made for students who can't count on the internet, so everything runs from a local SQLite database and syncs to Supabase only when a connection shows up.
 
-`Godot 4` `GDScript` `SQLite` `Supabase` `Gemini 2.5 Flash`
+Gemini writes the questions and the feedback, but it never grades anything. Ordinary code checks the answers, and it knows that `1/2`, `0.5` and `2/4` are the same number. A wrong answer is matched to a known mistake before the AI is asked to explain it, and if the AI can't be reached, the game falls back to templates and keeps going.
 
-<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/btn-source.svg" height="30" alt="TAKO source" /></a>
+<img src="assets/stack-tako.svg" height="36" alt="Built with Godot 4, GDScript, SQLite, Supabase, Gemini 2.5 Flash" />
+
+<a href="https://github.com/russellmagdaong/tako-game"><img src="assets/btn-source.svg" height="40" alt="TAKO source" /></a>
 
 <br clear="both" />
 
 ### Algebrawl
 
-<a href="https://algebrawl.vercel.app"><img src="assets/algebrawl.png" align="right" width="46%" alt="Algebrawl's title screen" /></a>
+<a href="https://algebrawl.vercel.app"><img src="assets/screen-algebrawl.png" align="right" width="46%" alt="Algebrawl's title screen" /></a>
 
-**Turn-based fights against famous mathematicians.** This started as a Java Swing project for a college class. I later ported it to the web so people could play it without installing anything. You battle Gauss, Newton and Fibonacci by solving problems, with KaTeX rendering the math and the Web Audio API generating the sound effects.
+**Turn-based fights against famous mathematicians.**<br />
+<sub>Web game · started as a Java class project</sub>
 
-The original Java version is still in the repo.
+You battle Gauss, Newton and Fibonacci, and every attack is a problem you have to solve. KaTeX renders the math, and the Web Audio API makes the sound effects on the fly.
 
-`React 19` `TypeScript` `Vite` `Tailwind CSS` `KaTeX`
+It started as a Java Swing project for a college class. I later ported it to the web so anyone can play it in a browser without installing anything. The original Java version is still in the repo.
 
-<a href="https://algebrawl.vercel.app"><img src="assets/btn-play.svg" height="30" alt="Play Algebrawl" /></a> <a href="https://github.com/russellmagdaong/algebrawl"><img src="assets/btn-source.svg" height="30" alt="Algebrawl source" /></a>
+<img src="assets/stack-algebrawl.svg" height="36" alt="Built with React 19, TypeScript, Vite, Tailwind CSS, KaTeX" />
+
+<a href="https://algebrawl.vercel.app"><img src="assets/btn-play.svg" height="40" alt="Play Algebrawl" /></a>&nbsp; <a href="https://github.com/russellmagdaong/algebrawl"><img src="assets/btn-source.svg" height="40" alt="Algebrawl source" /></a>
 
 <br clear="both" />
 
-## Tools I reach for
+### NOVA <sub>now building</sub>
 
-<table>
-  <tr>
-    <td width="170"><b>Games</b></td>
-    <td width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" height="28" alt="Godot" title="Godot" /></td>
-    <td>Godot 4, GDScript</td>
-  </tr>
-  <tr>
-    <td width="170"><b>Web</b></td>
-    <td width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="28" alt="TypeScript" title="TypeScript" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="28" alt="React" title="React" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="28" alt="Vite" title="Vite" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="28" alt="Tailwind CSS" title="Tailwind CSS" /></td>
-    <td>TypeScript, React, Vite, Tailwind CSS</td>
-  </tr>
-  <tr>
-    <td width="170"><b>Backend and data</b></td>
-    <td width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="28" alt="C#" title="C#" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" height="28" alt="ASP.NET Core" title="ASP.NET Core" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="28" alt="PostgreSQL" title="PostgreSQL" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="28" alt="SQLite" title="SQLite" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="28" alt="Supabase" title="Supabase" /></td>
-    <td>C#, ASP.NET Core, PostgreSQL, SQLite, Supabase</td>
-  </tr>
-  <tr>
-    <td width="170"><b>Also comfortable in</b></td>
-    <td width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="28" alt="Java" title="Java" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="28" alt="Python" title="Python" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="28" alt="C++" title="C++" /></td>
-    <td>Java, Python, C++</td>
-  </tr>
-</table>
+<a href="https://github.com/russellmagdaong/nova-voice-assistant"><img src="assets/screen-nova.png" align="right" width="46%" alt="NOVA's six pixel-art mascots (a cat, a robot, a fox, a frog, a ghost and an axolotl) in every state" /></a>
 
-## Other things
+**A "Hey Nova" voice assistant for Windows that answers with Claude.**<br />
+<sub>Personal project · started November 2026</sub>
 
-- DOST-SEI Scholar
-- PMI Project Management Ready, Project Management Institute
-- Python developer certification
+Say "Hey Nova" and ask anything. NOVA answers out loud, using Claude through the signed-in Claude Code CLI, so it needs no API key. It lives at the bottom of the screen as a pixel-art mascot that peeks up from the edge and pops up with a card when you talk to it. The wake word runs offline with Vosk, Whisper turns speech into text, and Kokoro speaks the answer on the GPU in under a second.
+
+The part I spent the most time on is what it can't do. Claude gets a short list of tools and nothing else: no shell, no files and no settings. Every input is checked, and apps only open if you ticked them yourself.
+
+<img src="assets/stack-nova.svg" height="36" alt="Built with Python, PySide6, Claude Code CLI, faster-whisper, Vosk, Kokoro TTS" />
+
+<a href="https://github.com/russellmagdaong/nova-voice-assistant"><img src="assets/btn-source.svg" height="40" alt="NOVA source" /></a>
+
+<br clear="both" />
+
+<h2><img src="assets/sign-store.svg" height="56" alt="Tools" /></h2>
+
+<img src="assets/tools.svg" width="100%" alt="Games: Godot 4, GDScript. Web: TypeScript, React, Vite, Tailwind CSS. Backend and data: C#, ASP.NET Core, PostgreSQL, SQLite, Supabase. Also comfortable in: Java, Python, C++." />
+
+<h2><img src="assets/sign-trophy-shop.svg" height="56" alt="Awards" /></h2>
+
+<img src="assets/awards.svg" width="100%" alt="1st Runner-Up, GCash ImaGnation 2026. 2nd Runner-Up, ACM TechSprint 2026. Dean's Lister, FEU Tech, 2025 to 2026. 6th Runner-Up, ARTwakening 2024. PMI Project Management Ready, Project Management Institute, 2026. IT Specialist: Python, Certiport, 2025. Presented the ODIN paper, FEU Tech Research Colloquium 2026. DOST-SEI Scholar." />
+
+<details>
+<summary><b>CTFs, certificates and organizations</b></summary>
+<br />
+
+**CTFs**
+- BrunnerCTF 2026: 363rd of 1,103 teams, as Billiard Boys
+- boroCTF 2026: rank 121, open division
+- VishwaCTF 2026: participant
+- V1T CTF 2025: rank 240
+- DEADFACE CTF 2025: competitor badge
+- Trend University Capture the Flag: preliminary round, 2025
+
+**Academic**
+- Dean's Bronze Certificate, FEU Institute of Technology: 2nd term S.Y. 2025-2026 and 2nd term S.Y. 2024-2025
+- Dean's Silver Certificate, FEU Institute of Technology: 3rd term S.Y. 2024-2025
+
+**Organizations**
+- Social Media Manager, iTamaraws Esports Club (2024 – 2026)
+- External Communications, ACM Student Chapter (2024 – 2025)
+- Member, ACM, JPCS and SAGE (2023 – 2026)
+
+</details>
+
+<h2><img src="assets/sign-post-office.svg" height="56" alt="Contact" /></h2>
+
+Want to talk games, code, or a project? Say hi.
+
+<p>
+  <a href="mailto:russelldizonmagdaong@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/russell-magdaong/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.facebook.com/russssm"><img src="assets/btn-facebook.svg" height="48" alt="Facebook" /></a>
+</p>
 
 <br />
 
 <div align="center">
-  <sub>The header is ODIN's in-game dialogue box. Pixel font: PIXY by 2DFUNS Studio (CC BY 3.0).</sub>
+  <img src="assets/postmark.svg" height="34" alt="Sent from a made-up Manila" />
+  <br />
+  <sub>The street, shops and pixel-me are from <a href="https://russm.vercel.app">my portfolio</a>, drawn in Aseprite. Pixel font: Jersey 10 (SIL Open Font License).</sub>
 </div>
